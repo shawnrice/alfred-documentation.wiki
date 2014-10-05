@@ -1,0 +1,5 @@
+## My script works when I run it from the Terminal, but it doesn't work when Alfred runs it.
+Alfred does not source `~/.bash_profile` before running, so some variables defined there are needed to run the script. Most often, the `$PATH` variable is the culprit. It might be tempting to fix the problem by adding `source ~/.bash_profile`, but that's a bad idea __if__ you're going to distribute the workflow because you can't rely on everyone's `~/.bash_profile` to have the same settings. Instead, use full paths to refer to executables or add entries to the `$PATH` variable manually.
+
+## When I run my script filter, nothing shows up
+You have a problem with the XML that your script is sending to Alfred. Anything that is output to `STDOUT` will appear, and so if there is something other than the XML, Alfred will choke. Otherwise, there might be invalid characters in the XML.
