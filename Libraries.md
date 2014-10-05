@@ -23,7 +23,8 @@ custom modifier subtitles).
 |[goAlfred](https://github.com/raguay/goAlfred)|Go|raguay|✓| | Sep 2014  |
 
 <a name="extended-xml"></a>
-\* Extended XML includes support for [copy][copytext] and [large text][largetext], and [custom modifier subtitles][customsubs]
+\* Extended XML includes support for [copy][copytext] and [large text][largetext],
+and [custom modifier subtitles][customsubs].
 
 
 ## AppleScript ##
