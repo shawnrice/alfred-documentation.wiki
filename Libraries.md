@@ -14,7 +14,7 @@ custom modifier subtitles).
 
 |Name|Language|Author|XML|Extended XML[*](#extended-xml)|Last Updated
 |---|---|---|---|---|---|
-|[Alfred Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Oct 2014 |
+|[Alfred-Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Oct 2014 |
 |[Workflows](http://dferg.us/workflows-class/)|PHP|David Ferguson|✓| | Jun 2013 |
 |[qWorkflow](https://github.com/qlassiqa/qworkflow)|AppleScript|ursanrazvan|✓| | May 2013 |
 |[BashWorkflowHandler](https://github.com/markokaestner/bash-workflow-handler)|Bash|\_mk\_|✓| | Nov 2013 |
