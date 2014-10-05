@@ -12,15 +12,19 @@ custom modifier subtitles).
 - [Python](#python)
 - [Ruby](#ruby)
 
-|Name|Language|Author|XML|Extended XML|Last Updated
+|Name|Language|Author|XML|Extended XML[*](#extended-xml)|Last Updated
 |---|---|---|---|---|---|
-|[Alfred Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| |
-|[Workflows](http://dferg.us/workflows-class/)|PHP|David Ferguson|✓| | |
-|[qWorkflow](https://github.com/qlassiqa/qworkflow)|AppleScript|ursanrazvan|✓| | |
-|[BashWorkflowHandler](https://raw.github.com/markokaestner/bash-workflow-handler/master/workflowHandler.sh)|Bash|\_mk\_|✓| | |
-|[Alfred2-Ruby-Template](http://zhaocai.github.io/alfred2-ruby-template)|Ruby|zhauwu|✓| | |
-|[Alfredo](https://github.com/springest/alfredo)|Ruby|Dennis Paagman|✓| | |
-|[goAlfred](https://github.com/raguay/goAlfred)|Go|raguay|✓| | |
+|[Alfred Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Oct 2014 |
+|[Workflows](http://dferg.us/workflows-class/)|PHP|David Ferguson|✓| | Jun 2013 |
+|[qWorkflow](https://github.com/qlassiqa/qworkflow)|AppleScript|ursanrazvan|✓| | May 2013 |
+|[BashWorkflowHandler](https://github.com/markokaestner/bash-workflow-handler)|Bash|\_mk\_|✓| | Nov 2013 |
+|[Alfred2-Ruby-Template](http://zhaocai.github.io/alfred2-ruby-template)|Ruby|zhauwu|✓| | Mar 2013 |
+|[Alfredo](https://github.com/springest/alfredo)|Ruby|Dennis Paagman|✓| | Apr 2013 |
+|[goAlfred](https://github.com/raguay/goAlfred)|Go|raguay|✓| | Sep 2014  |
+
+<a name="extended-xml"></a>
+\* Extended XML includes support for [copy][copytext] and [large text][largetext], and [custom modifier subtitles][customsubs]
+
 
 ## AppleScript ##
 
@@ -42,6 +46,7 @@ custom modifier subtitles).
 [![Coverage Status](https://img.shields.io/coveralls/deanishe/alfred-workflow.svg)](https://coveralls.io/r/deanishe/alfred-workflow?branch=master)
 [![Latest Version](https://pypip.in/version/Alfred-Workflow/badge.svg?text=version)](https://pypi.python.org/pypi/Alfred-Workflow/)
 [![License](https://pypip.in/license/Alfred-Workflow/badge.svg)](https://pypi.python.org/pypi/Alfred-Workflow/)
+
 
 Supports all features of Alfred 2.5.
 
@@ -67,3 +72,8 @@ a list of some workflows based on Alfred-Workflow.
 
 ## Ruby ##
 
+
+
+[copytext]: Alfred-XML#copy-text
+[largetext]: Alfred-XML#large-text
+[customsubs]: Alfred-XML#subtitle
