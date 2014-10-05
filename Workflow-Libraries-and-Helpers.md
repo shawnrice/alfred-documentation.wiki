@@ -17,4 +17,8 @@ Here is a short list:
 More to come....
 
 ## Helpers
-Alfred Bundler: AppleScript, Bash, PHP, Python, Ruby. Author: The Alfred Bundler Team.
+[Alfred Bundler](http://shawnrice.github.io/alfred-bundler) by The Alfred Bundler Team
+
+A dependency downloader framework that uses shared assets.
+
+Native support for AppleScript, Bash, PHP, Python, Ruby. Other languages can still use it.
