@@ -35,5 +35,8 @@ Alfred re-runs the script filter with each subsequent keystroke after each scrip
 
 ------
 See also:
-* [Script Filters on official Alfred Documentation](http://support.alfredapp.com/workflows:config:inputs-script-filter)
 * [[Alfred XML]]
+
+-----
+External Links:
+* [Script Filters on official Alfred Documentation](http://support.alfredapp.com/workflows:config:inputs-script-filter)
