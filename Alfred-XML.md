@@ -67,11 +67,11 @@ all possible options.
     <item uid="home" valid="YES" autocomplete="Home Folder" type="file">
         <title>Home Folder</title>
         <subtitle>Home folder ~/</subtitle>
-        <subtitle mod="shift">Subtext when shift is pressed</subtitle>
-        <subtitle mod="fn">Subtext when fn is pressed</subtitle>
-        <subtitle mod="ctrl">Subtext when ctrl is pressed</subtitle>
-        <subtitle mod="alt">Subtext when alt is pressed</subtitle>
-        <subtitle mod="⌘">Subtext when ⌘ is pressed</subtitle>
+        <subtitle mod="shift">Subtext when SHIFT is pressed</subtitle>
+        <subtitle mod="fn">Subtext when FN is pressed</subtitle>
+        <subtitle mod="ctrl">Subtext when CTRL is pressed</subtitle>
+        <subtitle mod="alt">Subtext when OPT is pressed</subtitle>
+        <subtitle mod="cmd">Subtext when CMD is pressed</subtitle>
         <text type="copy">Text when copying</text>
         <text type="largetype">Text for LargeType</text>
         <icon type="fileicon">~/</icon>
