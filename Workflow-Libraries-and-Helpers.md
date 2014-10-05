@@ -4,15 +4,11 @@ Here is a short list:
 
 ## Libraries
 
-|   |   |   |   |   |
+|Name|Language|Author|   |   |
 |---|---|---|---|---|
+|Alfred Workflow|Python|Dean Jackson|   |   |
+|Workflows Class|PHP|David Ferguson|   |   |
 |   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
-Alfred Workflow: Python. Author: Dean.
-Alfred Workflows Class: PHP. Author: David Ferguson.
-
 
 ## Helpers
 Alfred Bundler: AppleScript, Bash, PHP, Python, Ruby. Author: The Alfred Bundler Team.
