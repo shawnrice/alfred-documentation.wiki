@@ -39,12 +39,12 @@ Alfred's Workflow Debugger, so use `STDERR` for your debugging messages.
 
 ### Generating XML ###
 
-You should probably use library to generate your XML. XML is a lot more
+You should probably use library to generate your XML. It's a lot more
 finicky that it appears at first glance, and it's fairly easy to create invalid
 XML.
 
 Unless your XML is hard-coded (i.e. never changes), it's much safer and
-more reliable to use a proper XML library than to try to roll your own XML.
+more reliable to use a proper XML library than to try to roll your own.
 
 Almost every language has multiple XML-generation libraries available (or
 built in). You may also want to consider using one of the
