@@ -151,7 +151,10 @@ These are specified in the XML file as additional `<subtitle>` elements with
 If the user presses `⇥` on a result, the query currently shown in Alfred's
 query box will be expanded to the `autocomplete` value of the selected result.
 
-When a user autocompletes a result with `⇥`, Alfred will run the Script
+If the user presses `↩` on a result with [`valid`](#valid) set to `no`, Alfred will expand the
+query as if the user pressed `⇥`.
+
+When a user autocompletes a result, Alfred will run the Script
 Filter again with the new query.
 
 If no `autocomplete` parameter is specified, using `⇥` on a result will
