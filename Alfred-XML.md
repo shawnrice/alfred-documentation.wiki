@@ -29,7 +29,7 @@ As Script Filters use `STDOUT` to send their results to Alfred as XML, you
 **must not** `print`/`echo` or otherwise log any output to `STDOUT` or it will
 break the XML, and Alfred will show no results.
 
-`STDOUT` is reserved for sending script output to Alfred. With Script Filters,
+`STDOUT` is reserved for sending script results to Alfred. With Script Filters,
 it's how you send XML back to Alfred, with other Scripts it's how you send a
 `{query}` to the next Action (e.g. a URL to Open URL or a message to Post
 Notification).
