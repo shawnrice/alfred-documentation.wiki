@@ -29,6 +29,11 @@ custom modifier subtitles).
 
 ### [Alfred-Workflow](http://www.deanishe.net/alfred-workflow/) ###
 
+[![Build Status](https://travis-ci.org/deanishe/alfred-workflow.svg?branch=master)](https://travis-ci.org/deanishe/alfred-workflow)
+[![Coverage Status](https://img.shields.io/coveralls/deanishe/alfred-workflow.svg)](https://coveralls.io/r/deanishe/alfred-workflow?branch=master)
+[![Latest Version](https://pypip.in/version/Alfred-Workflow/badge.svg?text=version)](https://pypi.python.org/pypi/Alfred-Workflow/)
+[![License](https://pypip.in/license/Alfred-Workflow/badge.svg)](https://pypi.python.org/pypi/Alfred-Workflow/)
+
 Supports all features of Alfred 2.5.
 
 #### Main features ####
@@ -48,7 +53,8 @@ Supports all features of Alfred 2.5.
 See the [documentation](http://www.deanishe.net/alfred-workflow/) for
 installation and usage instructions.
 
-[Here](https://github.com/deanishe/alfred-workflow#workflows-using-alfred-workflow)'s a list of some workflows based on Alfred-Workflow.
+[Here](https://github.com/deanishe/alfred-workflow#workflows-using-alfred-workflow)'s
+a list of some workflows based on Alfred-Workflow.
 
 ## Ruby ##
 
