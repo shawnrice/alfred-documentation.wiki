@@ -1,5 +1,38 @@
 A script filter is a workflow [[input object]] that dynamically creates a list of options defined through [[Alfred's XML|Alfred XML]].
 
+## The Anatomy of a Script Filter
+#### Keyword
+The keyword that is used to invoke the script filter.
+
+#### with space
+Whether or not a space is used for an argument.
+
+#### Argument
+Whether or not the script filter takes an argument.
+
+#### Placeholder Title
+The text shown in the "Title" space before the script filter is run.
+
+#### Placeholder Subtext
+The text shown in the "subtext" space before the script filter is run.
+
+#### "Please Wait" Subtext
+The text shown in the "subtext" space as the script filter is being run the first time.
+
+#### Language
+The coding language of the script in the Script box.
+
+#### Escaping
+Which characters will be escaped when the argument is passed to the script.
+
+#### Script
+The code to run when the script filter is executed.
+
+## How a script filter works
+When a user finishes typing the keyword the script is run if the script filter's `Argument` is set either to `No Argument` or `Argument Optional`. It isn't run for `Argument Required` until the user starts to type an argument. If the `Argument` is set to `No Argument`, then the script filter will not be run again on subsequent keystrokes.
+
+Alfred re-runs the script filter with each subsequent keystroke after each script is done. Let me re-phrase: Alfred runs the script with the argument after each run is completed. So, once the user types `keyword a`, the script filter runs with the argument `a`. If the user keeps typing `keyword argu` and as the first run of the script finishes, then the results for `keyword a` will be displayed as the script is re-run with the argument `argu`.
+
 ------
 See also:
 * [Script Filters on official Alfred Documentation](http://support.alfredapp.com/workflows:config:inputs-script-filter)
