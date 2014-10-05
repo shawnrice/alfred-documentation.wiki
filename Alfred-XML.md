@@ -196,7 +196,8 @@ either `YES` or `NO` (or `yes` or `no`: Alfred isn't fussy about the case):
 `valid` determines whether a user can action a result in Alfred's results list
 or not (`"YES"` meaning they can). If a result is of [type](#type) `file`, then
 the user can still perform File Actions on it (if [arg](#arg) is set to a
-valid filepath) by using Alfred's File Action key (`→` by default).
+valid filepath) by using Alfred's File Action key (`→` by default) even if
+the result is not valid (`valid="NO"`).
 
 Specifying `valid="YES"` has no effect if [arg](#arg) isn't set.
 
