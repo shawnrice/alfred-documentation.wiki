@@ -1,4 +1,3 @@
-
 ## Introduction ##
 
 **This document is valid as of version 2.5 of Alfred.**
@@ -166,7 +165,7 @@ to the Action(s) or Output(s) your Script Filter is connected to when the
 result is "actioned" (i.e. by selecting it and hitting `↩` or using `⌘+NUM`).
 
 Additionally, if you press `⌘+C` on a result in Alfred, `arg` will be copied to
-the pasteboard (unless you have set [copy text](#copytext) for the
+the pasteboard (unless you have set [copy text](#copy-text) for the
 item).
 
 Other than being copyable, setting `arg` doesn't make great deal of sense
