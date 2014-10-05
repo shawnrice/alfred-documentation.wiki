@@ -1,0 +1,54 @@
+This is a list of some of the libraries available for writing Alfred workflows
+(and specifically Script Filters).
+
+Bear in mind that a library may not be up-to-date with regard to
+support for newer Alfred Script Filter features (e.g. copy and large text,
+custom modifier subtitles).
+
+- [AppleScript](#applescript)
+- [Bash](#bash)
+- [Go](#go)
+- [PHP](#php)
+- [Python](#python)
+- [Ruby](#ruby)
+
+
+## AppleScript ##
+
+
+## Bash ##
+
+
+## Go ##
+
+
+## PHP ##
+
+
+## Python ##
+
+### [Alfred-Workflow](http://www.deanishe.net/alfred-workflow/) ###
+
+Supports all features of Alfred 2.5.
+
+#### Main features ####
+
+- Catches and logs workflow errors for easier development and support
+- "Magic" arguments to help development/debugging
+- Auto-saves settings
+- Super-simple data caching
+- Fuzzy search/filtering with diacritic folding
+- Keychain support for secure storage of passwords, API keys etc.
+- Simple generation of Alfred feedback (XML output)
+- Easily launch background tasks (daemons) to keep your workflow responsive
+- Check for new versions and update workflows hosted on GitHub
+- Input/output decoding for handling non-ASCII text
+- Lightweight web API with [Requests](http://docs.python-requests.org/en/latest/)-like interface
+
+See the [documentation](http://www.deanishe.net/alfred-workflow/) for
+installation and usage instructions.
+
+[Here](https://github.com/deanishe/alfred-workflow#workflows-using-alfred-workflow)'s a list of some workflows based on Alfred-Workflow.
+
+## Ruby ##
+
