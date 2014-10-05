@@ -1,4 +1,4 @@
-A script filter is a workflow [[input object]] that dynamically creates a list of options defined through [[Alfred's XML|Alfred XML]].
+A script filter is a workflow [[input object|Input Object]] that dynamically creates a list of options defined through [[Alfred's XML|Alfred XML]].
 
 ## The Anatomy of a Script Filter
 #### Keyword
