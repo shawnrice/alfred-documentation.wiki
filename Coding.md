@@ -6,7 +6,6 @@ These pages should link to more specific aspects of coding that come from repeat
 * [PHP](#php)
 * [Python](#python)
 * [Ruby](#ruby)
-
 * [[Environmental Variables]]
 
 ## AppleScript
