@@ -17,7 +17,7 @@ custom modifier subtitles).
 |[Alfred-Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Oct 2014 |
 |[Workflows](http://dferg.us/workflows-class/)|PHP|David Ferguson|✓| | Jun 2013 |
 |[qWorkflow](https://github.com/qlassiqa/qworkflow)|AppleScript|ursanrazvan|✓| | May 2013 |
-|[BashWorkflowHandler](https://github.com/markokaestner/bash-workflow-handler)|Bash|\_mk\_|✓| | Nov 2013 |
+|[Bash Workflow Handler](https://github.com/markokaestner/bash-workflow-handler)|Bash|\_mk\_|✓| | Nov 2013 |
 |[Alfred2-Ruby-Template](http://zhaocai.github.io/alfred2-ruby-template)|Ruby|zhauwu|✓| | Mar 2013 |
 |[Alfredo](https://github.com/springest/alfredo)|Ruby|Dennis Paagman|✓| | Apr 2013 |
 |[goAlfred](https://github.com/raguay/goAlfred)|Go|raguay|✓| | Sep 2014  |
