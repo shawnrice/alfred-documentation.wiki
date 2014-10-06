@@ -13,12 +13,48 @@ These pages should link to more specific aspects of coding that come from repeat
 It is important to note which versions OS X uses per release.
 
 #### Snow Leopard (10.6)
+|Name|Version|
+|----|-------|
+|`ApppleScript`|`N/A`|
+|`Bash`|`?`|
+|`Perl`|`?`|
+|`PHP`|`?`|
+|`Python`|`?`|
+|`Ruby`|`?`|
+|`Zsh`|`?`|
 
 #### Lion (10.7)
+|Name|Version|
+|----|-------|
+|`ApppleScript`|`N/A`|
+|`Bash`|`?`|
+|`Perl`|`?`|
+|`PHP`|`?`|
+|`Python`|`?`|
+|`Ruby`|`?`|
+|`Zsh`|`?`|
 
 #### Mountain Lion (10.8)
+|Name|Version|
+|----|-------|
+|`ApppleScript`|`N/A`|
+|`Bash`|`?`|
+|`Perl`|`?`|
+|`PHP`|`5.3.?`|
+|`Python`|`?`|
+|`Ruby`|`?`|
+|`Zsh`|`?`|
 
 #### Mavericks (10.9)
+|Name|Version|
+|----|-------|
+|`ApppleScript`|`N/A`|
+|`Bash`|`?`|
+|`Perl`|`?`|
+|`PHP`|`5.4.?`|
+|`Python`|`?`|
+|`Ruby`|`?`|
+|`Zsh`|`?`|
 
 #### Yosemite (10.10)
 
