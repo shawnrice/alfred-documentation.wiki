@@ -4,6 +4,18 @@ especially if you want to get proper paths.
 Bash has `$HOME` and `$USER`, but you can access the variables from other
 languages without having to run them as a shell script.
 
+## AppleScript ##
+
+## Bash ##
+
+````
+$HOME
+````
+
+````
+$USER
+````
+
 ## PHP ##
 
 ```php
@@ -35,3 +47,9 @@ To access files/directories in a user's home directory, Python also provides the
 ```
 
 ...
+
+## Ruby ##
+
+-----
+See also:
+* [[Alfred Specific Environmental Variables]]
