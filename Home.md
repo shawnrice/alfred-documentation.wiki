@@ -6,3 +6,4 @@ Welcome to the alfred-documentation wiki!
   * [[Alfred XML]]
   * [[Libraries]]
   * [[Other Helpers]]
+  * [[Best Practices for Workflows]]
