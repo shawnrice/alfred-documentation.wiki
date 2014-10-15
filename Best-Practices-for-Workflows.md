@@ -11,10 +11,12 @@ There are "volatile" (cache) and "non-volatile" (data) directories (see below fo
 
 Use the volatile/cache directory to store temporary data or data that is easily replaced/recreated, such as data your workflow pulls from a web service or application, or generates automatically itself. Use the non-volatile/data directory for user-created data, such as workflow settings or data entered by the user.
 
+### Directory locations
+
 + Volatile: `~/Library/Caches/com.runningwithcrayons.Alfred-2/Workflow Data/[bundle id]`  
 + Non-Volatile: `~/Library/Application Support/Alfred 2/Workflow Data/[bundle id]`
 
-You can access these directories through the [[Alfred Specific Environmental Variables]] `alfred_workflow_cache` and `alfred_workflow_data`.
+These paths are available in the [[Alfred Specific Environmental Variables]] `alfred_workflow_cache` and `alfred_workflow_data`.
 
 
 ------
