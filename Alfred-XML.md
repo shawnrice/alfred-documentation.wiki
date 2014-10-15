@@ -334,10 +334,3 @@ show the corresponding UTI in the list (in this screenshot, I dragged a
 You can also find the UTI of a file (along with much of its other metadata)
 by running `mdls /path/to/the/file` in Terminal.
 
-
-## Attribution ##
-
-This document was adapted from the
-[Alfred-Workflow documentation](http://www.deanishe.net/alfred-workflow/xml_format.html),
-which is released under the
-[creative commons Attribution-NonCommercial licence](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
