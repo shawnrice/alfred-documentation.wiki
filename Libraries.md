@@ -85,4 +85,6 @@ a list of some workflows based on Alfred-Workflow.
 
 ### [alfred-rs](https://github.com/kballard/alfred-rs) ###
 
+[![Build Status](https://travis-ci.org/kballard/alfred-rs.svg?branch=master)](https://travis-ci.org/kballard/alfred-rs)
+
 Provides support for serializing workflow items, including XML-safe output. Primarily intended to support my own workflows, the eventual goal is to provide any functionality that makes writing workflows more convenient.
