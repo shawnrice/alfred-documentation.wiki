@@ -11,6 +11,7 @@ custom modifier subtitles).
 - [PHP](#php)
 - [Python](#python)
 - [Ruby](#ruby)
+- [Rust](#rust)
 
 |Name|Language|Author|XML|Extended XML[*](#extended-xml)|Last Updated
 |---|---|---|---|---|---|
@@ -21,6 +22,7 @@ custom modifier subtitles).
 |[Alfred2-Ruby-Template](http://zhaocai.github.io/alfred2-ruby-template)|Ruby|zhauwu|✓| | Mar 2013 |
 |[Alfredo](https://github.com/springest/alfredo)|Ruby|Dennis Paagman|✓| | Apr 2013 |
 |[goAlfred](https://github.com/raguay/goAlfred)|Go|raguay|✓| | Sep 2014  |
+|[alfred-rs](https://github.com/kballard/alfred-rs)|Rust|Kevin Ballard|✓|✓| Oct 2014 |
 
 <a name="extended-xml"></a>
 \* Extended XML includes support for [copy][copytext] and [large text][largetext],
@@ -78,3 +80,9 @@ a list of some workflows based on Alfred-Workflow.
 [copytext]: Alfred-XML#copy-text
 [largetext]: Alfred-XML#large-text
 [customsubs]: Alfred-XML#subtitle
+
+## Rust ##
+
+### [alfred-rs](https://github.com/kballard/alfred-rs) ###
+
+Provides support for serializing workflow items, including XML-safe output. Primarily intended to support my own workflows, the eventual goal is to provide any functionality that makes writing workflows more convenient.
