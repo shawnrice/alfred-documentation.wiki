@@ -172,7 +172,9 @@ the pasteboard (unless you have set [copy text](#copy-text) for the
 item).
 
 Other than being copyable, setting `arg` doesn't make great deal of sense
-unless the item is also [valid](#valid).
+unless the item is also [valid](#valid). An exception is if you have set
+the item's [type](#type) to `file`. In this case, a user can still use
+File Actions on an item, even if it is `invalid`.
 
 **Note:** `arg` may also be specified as an attribute of the `<item>`
 element, but specifying it as a child element of `<item>` is more flexible:
