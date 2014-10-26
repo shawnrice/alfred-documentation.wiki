@@ -1,4 +1,3 @@
-
 If your Run Script or Script Filter accept an argument, you add this
 to the Script box with the `{query}` macro.
 
@@ -10,7 +9,7 @@ script will fail when passed certain input. The options you must select
 also vary between languages.
 
 In all cases, it's safest to embed `{query}` as `"{query}"` (i.e. not
-`'{query}'` or `'''{query}'''` or as a heredoc etc.) in your script,
+`'{query}'` or `'''{query}'''` or as a [heredoc][heredoc] etc.) in your script,
 as Alfred can correctly escape the double quotes, but offers no escaping
 option for single quotes or heredoc delimiters etc.
 
@@ -58,3 +57,6 @@ Escaping options:
 
 
 ## Ruby ##
+
+
+[heredoc]: http://tldp.org/LDP/abs/html/here-docs.html
