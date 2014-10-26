@@ -39,7 +39,7 @@ Alfred's Workflow Debugger, so use `STDERR` for your debugging messages.
 
 ### Generating XML ###
 
-You should probably use library to generate your XML. It's a lot more
+You should probably use a library to generate your XML. It's a lot more
 finicky that it appears at first glance, and it's fairly easy to create invalid
 XML.
 
