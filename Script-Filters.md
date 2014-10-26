@@ -7,10 +7,17 @@ A script filter is a workflow [[input object|Input Object]] that dynamically cre
 The keyword that is used to invoke the script filter.
 
 #### with space
-Whether or not a space is used for an argument.
+Whether or not Alfred should wait for a trailing space before calling the script filter.
+
+What this means in practice is that if your script filter doesn't require an argument, Alfred will run
+the script when its query partially matches the script filters's keyword and show the script filter's
+results in its results list.
+
+If `with space` is selected, when you hit `⇥` on your script filter's result to autocomplete it,
+Alfred will add a space.
 
 #### Argument
-Whether or not the script filter takes an argument.
+Whether or not the script filter takes an optional or required argument.
 
 #### Placeholder Title
 The text shown in the "Title" space before the script filter is run.
@@ -26,6 +33,8 @@ The coding language of the script in the Script box.
 
 #### Escaping
 Which characters will be escaped when the argument is passed to the script.
+The exact options you need to select vary from language to language. Please see
+[[Escaping query]] for more information.
 
 #### Script
 The code to run when the script filter is executed.
