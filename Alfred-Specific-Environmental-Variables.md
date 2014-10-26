@@ -60,17 +60,17 @@ puts ENV['alfred_workflow_bundleid']
 
 ## Available environmental variables ##
 
-* `alfred_version`
+### `alfred_version`
 
 The current version of Alfred, e.g. `2.5.1`. This may be useful for
 enabling/disabling workflow features only supported by newer versions.
 
-* `alfred_version_build`
+### `alfred_version_build`
 
 The current build of Alfred, e.g. `308`.  This may be useful for
 enabling/disabling workflow features only supported by newer versions.
 
-* `alfred_workflow_bundleid`
+### `alfred_workflow_bundleid`
 
 The unique identifier of the running workflow, e.g.
 `net.deanishe.alfred-test`. This is set in the Details tab of the workflow
@@ -82,7 +82,7 @@ necessary, for example, for your workflow's
 [cache and data directories](./Best-Practices-for-Workflows#data-storage), and
 most workflow libraries will not work without one.
 
-* `alfred_workflow_data`
+### `alfred_workflow_data`
 
 The running workflow's data directory, e.g. `~/Library/Application Support/Alfred 2/Workflow Data/net.deanishe.alfred-test`.
 
@@ -90,7 +90,7 @@ This is where your workflow should save its permanent data (e.g. user settings,
 API keys). See the [Best Practices](./Best-Practices-for-Workflows#data-storage)
 page for more information.
 
-* `alfred_workflow_cache`
+### `alfred_workflow_cache`
 
 The running workflow's cache directory, e.g. `~/Library/Caches/com.runningwithcrayons.Alfred-2/Workflow Data/net.deanishe.alfred-test`.
 
@@ -98,19 +98,19 @@ This is where your workflow should store any temporary or cache data (e.g.
 log files). See the [Best Practices](Best-Practices-for-Workflows#data-storage)
 page for more information.
 
-* `alfred_workflow_uid`
+### `alfred_workflow_uid`
 
 The running workflow's UID, e.g. `user.workflow.0A0DA75E-0DFE-4DA4-95EF-FAC2C95C124E`.
 Basically, this is the name of the directory in which Alfred has installed
 the workflow.
 
-* `alfred_workflow_name`
+### `alfred_workflow_name`
 
 The running workflow's name, e.g. `My Test Workflow`. The name of the workflow
 as shown in the workflow list in Alfred Preferences and set in the Details
 tab of workflow settings.
 
-* `alfred_theme_subtext`
+### `alfred_theme_subtext`
 
 The user's setting for subtext visibility (set in Alfred Preferences >
 Appearance > Options).
@@ -125,12 +125,12 @@ Appearance > Options).
 **Note:** These values, like all environmental variables, are strings, not
 integers.
 
-* `alfred_theme_background`
+### `alfred_theme_background`
 
 The theme background's color (in rgba format), e.g. `rgba(255,255,255,1.00)`.
 
 
-* `alfred_preferences`
+### `alfred_preferences`
 
 The path to the base directory where Alfred's preferences are stored, e.g.
 `~/Dropbox/Config/Alfred 2/Alfred.alfredpreferences`. The
@@ -139,7 +139,7 @@ shows as a single file. Right-click and select "Show Package Contents" to
 poke around inside it.
 
 
-* `alfred_preferences_localhash`
+### `alfred_preferences_localhash`
 
 This is the identifier for machine-specific preferences, e.g.
 `3b199235f622c5e93b5731756e19867edfb2f354`. It is the name of a directory
@@ -147,7 +147,7 @@ contained within `Alfred.alfredpreferences/preferences/local/`.
 
 Machine-specific settings, such as theme, are stored within this directory.
 
-* `alfred_theme`
+### `alfred_theme`
 
 The UID of the current Alfred theme, e.g.
 `alfred.theme.custom.DE3D17CA-64A2-4B42-A3F6-C71DB1201F88`. The theme is
