@@ -13,6 +13,9 @@ In all cases, it's safest to embed `{query}` as `"{query}"` (i.e. not
 as Alfred can correctly escape the double quotes, but offers no escaping
 option for single quotes or heredoc delimiters etc.
 
+This being the case, there is always the possibility that some input will
+break your script because Alfred doesn't appropriately escape `{query}`.
+
 
 ## AppleScript ##
 
