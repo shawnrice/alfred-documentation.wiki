@@ -14,7 +14,8 @@ as Alfred can correctly escape the double quotes, but offers no escaping
 option for single quotes or heredoc delimiters etc.
 
 This being the case, there is always the possibility that some input will
-break your script because Alfred doesn't appropriately escape `{query}`.
+break your script because Alfred doesn't appropriately escape `{query}`
+if you haven't used `"{query}"`.
 
 
 ## AppleScript ##
