@@ -15,7 +15,7 @@ custom modifier subtitles).
 
 |Name|Language|Author|XML|Extended XML[*](#extended-xml)|Last Updated
 |---|---|---|---|---|---|
-|[Alfred-Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Oct 2014 |
+|[Alfred-Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Dec 2014 |
 |[Workflows](http://dferg.us/workflows-class/)|PHP|David Ferguson|✓| | Jun 2013 |
 |[qWorkflow](https://github.com/qlassiqa/qworkflow)|AppleScript|ursanrazvan|✓| | May 2013 |
 |[Bash Workflow Handler](https://github.com/markokaestner/bash-workflow-handler)|Bash|\_mk\_|✓| | Nov 2013 |
@@ -66,6 +66,7 @@ Supports all features of Alfred 2.5.
 - Check for new versions and update workflows hosted on GitHub
 - Input/output decoding for handling non-ASCII text
 - Lightweight web API with [Requests](http://docs.python-requests.org/en/latest/)-like interface
+- Auto-update workflows from GitHub repos
 
 See the [documentation](http://www.deanishe.net/alfred-workflow/) for
 installation and usage instructions.
