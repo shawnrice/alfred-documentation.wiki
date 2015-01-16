@@ -15,7 +15,7 @@ custom modifier subtitles).
 
 |Name|Language|Author|XML|Extended XML[*](#extended-xml)|Last Updated
 |---|---|---|---|---|---|
-|[Alfred-Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Dec 2014 |
+|[Alfred-Workflow](#alfred-workflow)|Python|Dean Jackson|✓|✓| Jan 2015 |
 |[Workflows](http://dferg.us/workflows-class/)|PHP|David Ferguson|✓| | Jun 2013 |
 |[qWorkflow](https://github.com/qlassiqa/qworkflow)|AppleScript|ursanrazvan|✓| | May 2013 |
 |[Bash Workflow Handler](https://github.com/markokaestner/bash-workflow-handler)|Bash|\_mk\_|✓| | Nov 2013 |
@@ -51,7 +51,7 @@ and [custom modifier subtitles][customsubs].
 [![License](https://pypip.in/license/Alfred-Workflow/badge.svg)](https://pypi.python.org/pypi/Alfred-Workflow/)
 
 
-Supports all features of Alfred 2.5.
+Supports all features of Alfred 2.6. • OS X 10.6+ • Python 2.6 and 2.7
 
 #### Main features ####
 
@@ -63,7 +63,6 @@ Supports all features of Alfred 2.5.
 - Keychain support for secure storage of passwords, API keys etc.
 - Simple generation of Alfred feedback (XML output)
 - Easily launch background tasks (daemons) to keep your workflow responsive
-- Check for new versions and update workflows hosted on GitHub
 - Input/output decoding for handling non-ASCII text
 - Lightweight web API with [Requests](http://docs.python-requests.org/en/latest/)-like interface
 - Auto-update workflows from GitHub repos
@@ -77,11 +76,6 @@ a list of some workflows based on Alfred-Workflow.
 ## Ruby ##
 
 
-
-[copytext]: Alfred-XML#copy-text
-[largetext]: Alfred-XML#large-text
-[customsubs]: Alfred-XML#subtitle
-
 ## Rust ##
 
 ### [alfred-rs](https://github.com/kballard/alfred-rs) ###
@@ -89,3 +83,9 @@ a list of some workflows based on Alfred-Workflow.
 [![Build Status](https://travis-ci.org/kballard/alfred-rs.svg?branch=master)](https://travis-ci.org/kballard/alfred-rs)
 
 Provides support for serializing workflow items, including XML-safe output. Primarily intended to support my own workflows, the eventual goal is to provide any functionality that makes writing workflows more convenient.
+
+
+
+[copytext]: Alfred-XML#copy-text
+[largetext]: Alfred-XML#large-text
+[customsubs]: Alfred-XML#subtitle
