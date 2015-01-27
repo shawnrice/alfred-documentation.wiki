@@ -4,6 +4,6 @@ Welcome to the alfred-documentation wiki!
 * [[Workflows]]
   * [[Script Filters]]
   * [[Alfred XML]]
-  * [[Libraries]]
+  * [[Workflow Libraries and Helpers]]
   * [[Other Helpers]]
   * [[Best Practices for Workflows]]
