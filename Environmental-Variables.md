@@ -87,9 +87,14 @@ To access files/directories in a user's home directory, Python also provides
 '/Users/username/Library/Logs/workflow-io.github.yourname.bundleid.log'
 ```
 
-...
-
 ### Ruby ###
+
+```ruby
+>> ENV["HOME"]
+"/Users/username"
+>> ENV["USER"]
+"username"
+```
 
 -----
 See also:
