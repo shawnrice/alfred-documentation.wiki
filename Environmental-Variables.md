@@ -22,11 +22,11 @@ As a result, any programs you've installed elsewhere (for example, Homebrew inst
 
 Because `$LANG` and associated locale variables are unset, any program that detects text encoding from the environment (e.g. `pbcopy` and `pbpaste`, Python) will default to ASCII. As a result, a script that works fine in your shell (typically UTF-8 encoding) may choke when run by Alfred.
 
-Set `LC_CTYPE=UTF-8` to make such programs behave:
+Set `LC_CTYPE=en_GB.UTF-8` to make such programs behave:
 
 ```bash
 # Without this line, ASCII is assumed and any non-ASCII gets mangled
-export LC_CTYPE=UTF-8
+export LC_CTYPE=en_GB.UTF-8
 pbpaste | grep "@done" | pbcopy
 ```
 
