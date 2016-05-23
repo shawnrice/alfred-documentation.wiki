@@ -49,9 +49,9 @@ locations is gone and the workflow has effectively been "reset".
 ### Directory locations
 
 - Volatile (i.e. cached data):
-  `~/Library/Caches/com.runningwithcrayons.Alfred-2/Workflow Data/<bundle id>`
+  `~/Library/Caches/com.runningwithcrayons.Alfred-3/Workflow Data/<bundle id>`
 - Non-Volatile (i.e. saved data):
-  `~/Library/Application Support/Alfred 2/Workflow Data/<bundle id>`
+  `~/Library/Application Support/Alfred 3/Workflow Data/<bundle id>`
 
 These paths are available in the [[Alfred Specific Environmental Variables]] `alfred_workflow_cache` and `alfred_workflow_data`.
 
